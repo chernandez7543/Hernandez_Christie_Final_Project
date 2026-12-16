@@ -75,4 +75,4 @@ The tests compile in C++17 with warnings treated as errors, run four input files
 
 Records live in memory. The task graph has three fixed stages. The program stores text metadata and revision notes. Possible extensions include saving and reopening a project, configurable stages, and links to production assets.
 
-Used ChatGPT as a resource and to fix errors. 
+Resources - Used ChatGPT as a resource and to fix errors. 
