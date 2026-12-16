@@ -1,0 +1,26 @@
+scene S01 Chase Rooftop
+add S01-003 S01 12 Drifting car
+add S01-001 S01 6 Rooftop jump
+next
+tasks
+submit S01-003
+complete S01-003 animation
+complete S01-003 layout
+complete S01-003 animation
+undo
+complete S01-003 lighting
+complete S01-003 animation
+complete S01-003 lighting
+submit S01-003
+submit S01-003
+complete S01-001 layout
+complete S01-001 animation
+complete S01-001 lighting
+submit S01-001
+review
+review
+review
+undo
+list
+outline
+quit

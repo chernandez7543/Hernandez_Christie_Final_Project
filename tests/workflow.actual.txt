@@ -1,0 +1,33 @@
+Animation Production Tracker. Type help for commands.
+Added scene S01.
+Added shot S01-003.
+Added shot S01-001.
+Next task S01-001 layout (day 6).
+Task order layout animation lighting
+Error: finish all tasks before submitting S01-003.
+Error: complete layout before animation.
+Completed S01-003 layout.
+Completed S01-003 animation.
+Undid S01-003 animation.
+Error: complete animation before lighting.
+Completed S01-003 animation.
+Completed S01-003 lighting.
+S01-003 is ready for review.
+Queued S01-003.
+Error: S01-003 is already queued or reviewed.
+Completed S01-001 layout.
+Completed S01-001 animation.
+Completed S01-001 lighting.
+S01-001 is ready for review.
+Queued S01-001.
+Reviewed S01-003 Drifting car.
+Reviewed S01-001 Rooftop jump.
+No shots waiting for review.
+No task completions to undo.
+S01-003 Drifting car | day 12 | reviewed
+S01-001 Rooftop jump | day 6 | reviewed
+Film
+  Sequence Chase
+    Scene S01 Rooftop
+      S01-003 Drifting car
+      S01-001 Rooftop jump

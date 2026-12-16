@@ -1,0 +1,13 @@
+scene S01 Chase Rooftop
+add A S01 12 First day twelve
+add B S01 6 Early
+add C S01 12 Second day twelve
+add D S01 20 Late
+deadlines 1
+deadlines 12
+deadlines 13
+deadlines 21
+next
+complete B layout
+next
+quit

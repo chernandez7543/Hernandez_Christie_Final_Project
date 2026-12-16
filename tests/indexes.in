@@ -1,0 +1,14 @@
+scene S03 Finale Wharf
+scene S02 Chase Rooftop chase
+scene S01 Chase Rooftop
+scene S04 Finale Rooftop
+scenes Rooftop
+scenes Zoo
+add S01-003 S01 12 Drifting car
+revise S01-003 First blocking pass
+revise S01-003 Tightened the turn
+revise S01-003 Changed the camera angle
+revisions S01-003 2 3
+revisions S01-003 4 9
+outline
+quit

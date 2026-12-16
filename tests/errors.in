@@ -1,0 +1,21 @@
+list
+review
+undo
+next
+add A S02 12 Unknown scene
+scene S01 Chase Rooftop
+scene S01 Chase Duplicate
+add A S01 0 Out of range
+add A S01 5bad Malformed
+add A S01 5
+add A S01 5 Original
+add A S01 7 Duplicate
+complete A unknown
+complete MISSING layout
+complete A layout
+complete A layout
+revisions A -1 2
+revisions A 3 2
+deadlines 999
+list
+quit
